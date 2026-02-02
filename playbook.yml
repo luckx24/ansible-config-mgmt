@@ -1,0 +1,10 @@
+---
+- name: Configuration Management Project
+  hosts: local
+  become: true
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: present
+        update_cache: yes
